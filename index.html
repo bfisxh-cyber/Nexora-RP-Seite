@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Nexora RP – Deine Welt. Deine Geschichte. Dein Nexora RP.">
+  <title>Nexora RP | Deine Welt. Deine Geschichte.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" data-page="home"><span class="brand-mark">N</span><span>NEXORA <b>RP</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">☰</button>
+    <nav id="mainNav">
+      <a href="#home" data-page="home" class="nav-link active">Startseite</a>
+      <a href="#rules" data-page="rules" class="nav-link">Regelwerke</a>
+      <a href="#games" data-page="games" class="nav-link">Spiele</a>
+      <a href="#discord" data-page="discord" class="nav-link">Discord</a>
+    </nav>
+    <div class="nav-actions" id="navActions">
+      <button class="btn btn-ghost btn-small" data-open-auth="login">Login</button>
+      <button class="btn btn-primary btn-small" data-open-auth="register">Registrieren <span>↗</span></button>
+    </div>
+    <div class="user-menu hidden" id="userMenu"><span class="user-dot"></span><span id="userName">Spieler</span><button class="btn btn-ghost btn-small" id="logoutBtn">Logout</button></div>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero wrap">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse"></span> OFFIZIELLE COMMUNITY-WEBSITE</div>
+          <h1>DEINE WELT.<br><span class="gradient-text">DEINE GESCHICHTE.</span></h1>
+          <p class="hero-sub">Willkommen bei <strong>Nexora RP</strong> – werde Teil einer Community, in der deine Entscheidungen Geschichten schreiben.</p>
+          <div class="hero-actions"><button class="btn btn-primary btn-large" data-page="discord">Community entdecken <span>↗</span></button><button class="btn btn-outline btn-large" data-page="rules">Regelwerke ansehen</button></div>
+          <div class="hero-meta"><span><i></i> Eine Community</span><span><i></i> Unzählige Möglichkeiten</span></div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="hero-emblem"><div class="emblem-glow"></div><span class="emblem-letter">N</span><span class="emblem-caption">NEXORA RP</span></div>
+          <div class="float-card card-top"><span class="mini-icon">✦</span><div><b>Dein Abenteuer</b><small>beginnt hier</small></div></div>
+          <div class="float-card card-bottom"><span class="online-dot"></span><div><b>Community</b><small>Werde ein Teil davon</small></div></div>
+          <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div><div class="spark spark-three">✦</div>
+        </div>
+      </div>
+      <section class="wrap intro-section">
+        <div class="section-heading"><span class="eyebrow">WILLKOMMEN IN NEXORA</span><h2>Mehr als nur ein <span class="gradient-text">Projekt.</span></h2><p>Entdecke alle wichtigen Bereiche an einem Ort.</p></div>
+        <div class="feature-grid">
+          <button class="feature-card" data-page="rules"><span class="feature-icon">⌘</span><h3>Regelwerke</h3><p>Alle wichtigen Regeln – klar strukturiert und jederzeit einsehbar.</p><span class="card-arrow">Bereich öffnen ↗</span></button>
+          <button class="feature-card" data-page="games"><span class="feature-icon">♟</span><h3>Spiele</h3><p>Kleine Minispiele für eine kurze Pause zwischen deinen Abenteuern.</p><span class="card-arrow">Spiele entdecken ↗</span></button>
+          <button class="feature-card" data-page="discord"><span class="feature-icon">◈</span><h3>Discord</h3><p>Triff die Community und bleib über Nexora RP informiert.</p><span class="card-arrow">Community ansehen ↗</span></button>
+        </div>
+      </section>
+      <section class="wrap quote-band"><div class="quote-symbol">“</div><div><p>Ein Server. Eine Community. Ein Ziel.</p><strong>DEIN NEXORA RP.</strong></div><span class="quote-star">✦</span></section>
+    </section>
+
+    <section class="page wrap content-page" id="page-rules">
+      <div class="page-heading reveal"><span class="eyebrow">FAIRPLAY BEGINNT MIT RESPEKT</span><h1>Unsere <span class="gradient-text">Regelwerke.</span></h1><p>Wähle das passende Regelwerk und informiere dich über die geltenden Bestimmungen.</p></div>
+      <div class="rule-switch">
+        <button class="rule-tab active" data-rule="discord"><span>◈</span><b>Discord-Regelwerk</b><small>10 Hauptkategorien</small></button>
+        <button class="rule-tab" data-rule="ingame"><span>♧</span><b>Ingame-Regelwerk</b><small>13 Hauptkategorien</small></button>
+      </div>
+      <div class="rule-tools"><div class="searchbox"><span>⌕</span><input id="ruleSearch" type="search" placeholder="Regeln durchsuchen …"></div><span class="rule-count" id="ruleCount">Discord-Regelwerk</span></div>
+      <div class="rules-layout"><aside class="rules-sidebar"><div class="sidebar-title">INHALT</div><div id="ruleToc"></div></aside><article class="rules-content" id="ruleContent"><div class="loading">Regelwerk wird geladen …</div></article></div>
+    </section>
+
+    <section class="page wrap content-page" id="page-games">
+      <div class="page-heading reveal"><span class="eyebrow">KLEINE PAUSE GEFÄLLIG?</span><h1>Unsere <span class="gradient-text">Spiele.</span></h1><p>Wähle ein Minispiel und leg direkt los. Viel Spaß!</p></div>
+      <div class="games-grid">
+        <button class="game-card" data-game="tictactoe"><span class="game-art art-xo">× <i>○</i></span><b>Tic Tac Toe</b><small>Spiele gegen die Website.</small><span class="card-arrow">Jetzt spielen ↗</span></button>
+        <button class="game-card" data-game="rps"><span class="game-art art-rps">✊ ✋ ✌</span><b>Schere, Stein, Papier</b><small>Kannst du den Computer schlagen?</small><span class="card-arrow">Jetzt spielen ↗</span></button>
+        <button class="game-card" data-game="connect"><span class="game-art art-connect">● ● ●</span><b>Vier Gewinnt</b><small>Verbinde vier Spielsteine.</small><span class="card-arrow">Jetzt spielen ↗</span></button>
+        <button class="game-card" data-game="snake"><span class="game-art art-snake">▰ ▰ ▣</span><b>Snake</b><small>Sammle Punkte und werde länger.</small><span class="card-arrow">Jetzt spielen ↗</span></button>
+        <button class="game-card" data-game="chess"><span class="game-art art-chess">♞ ♜ ♛</span><b>Schach</b><small>Spiele eine Partie auf dem Brett.</small><span class="card-arrow">Jetzt spielen ↗</span></button>
+      </div>
+      <div class="game-stage hidden" id="gameStage"><div class="game-stage-head"><div><span class="eyebrow">NEXORA ARCADE</span><h2 id="gameTitle">Spiel</h2></div><button class="btn btn-ghost btn-small" id="closeGame">Zurück zu allen Spielen</button></div><div id="gameMount"></div></div>
+    </section>
+
+    <section class="page wrap content-page" id="page-discord">
+      <div class="discord-hero reveal"><div class="discord-orb">◈</div><span class="eyebrow">WIR SEHEN UNS AUF DISCORD</span><h1>Werde Teil der<br><span class="gradient-text">Nexora-Community.</span></h1><p>Alle Neuigkeiten, Gespräche und wichtigen Informationen rund um Nexora RP findest du auf unserem Discord-Server.</p><a class="btn btn-primary btn-large" id="discordLink" href="#" target="_blank" rel="noopener noreferrer">Discord beitreten <span>↗</span></a><small class="muted discord-note">Klicke auf „Discord beitreten“, um direkt unserem Server beizutreten.</small></div>
+    </section>
+
+    <section class="page wrap content-page auth-page" id="page-auth">
+      <div class="auth-card">
+        <div class="auth-logo">N</div><span class="eyebrow">NEXORA COMMUNITY ACCOUNT</span><h1 id="authTitle">Willkommen zurück.</h1><p id="authSubtitle">Melde dich mit deinem Namen und Passwort an.</p>
+        <form id="authForm" autocomplete="on">
+          <div id="usernameField"><label for="authUsername">Dein Community-Name</label><input id="authUsername" name="username" minlength="3" maxlength="20" placeholder="z. B. Mats" autocomplete="nickname"></div>
+          <label for="authEmail">E-Mail-Adresse</label><input id="authEmail" name="email" type="email" placeholder="name@beispiel.de" required autocomplete="email">
+          <label for="authPassword">Passwort</label><input id="authPassword" name="password" type="password" minlength="8" maxlength="72" placeholder="Mindestens 8 Zeichen" required autocomplete="current-password">
+          <div class="form-message" id="authMessage" role="status"></div>
+          <button class="btn btn-primary btn-large full" id="authSubmit" type="submit">Einloggen <span>↗</span></button>
+        </form>
+        <p class="auth-switch" id="authSwitch">Noch kein Konto? <button type="button" data-open-auth="register">Jetzt registrieren</button></p>
+        <div class="auth-foot">Deine E-Mail-Adresse wird für die sichere Anmeldung über Supabase benötigt. Sie wird anderen Spielern nicht angezeigt.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home" data-page="home"><span class="brand-mark">N</span><span>NEXORA <b>RP</b></span></a><span>© <span id="year"></span> Nexora RP. Mit Leidenschaft gestaltet.</span><a href="#rules" data-page="rules">Regelwerke</a></div></footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

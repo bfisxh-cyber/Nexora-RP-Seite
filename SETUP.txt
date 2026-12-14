@@ -1,0 +1,21 @@
+NEXORA RP – GITHUB PAGES + SUPABASE
+
+1) Erstelle ein Supabase-Projekt.
+2) Öffne Project Settings → API Keys.
+3) Kopiere Project URL und Publishable Key.
+4) Öffne public/config.js und ersetze die beiden HIER_... Platzhalter.
+5) Lade den gesamten Inhalt des Ordners public in dein GitHub-Pages-Repository hoch (index.html muss im veröffentlichten Stammordner liegen).
+6) In Supabase unter Authentication → URL Configuration deine GitHub-Pages-Adresse als Site URL und Redirect URL eintragen.
+7) Unter Authentication → Providers sicherstellen, dass Email aktiviert ist.
+
+REGISTRIERUNG / LOGIN:
+- Für Supabase Auth wird eine E-Mail-Adresse benötigt. Sie wird nicht öffentlich angezeigt.
+- Der Community-Name wird als Profil-Metadatum gespeichert.
+- Bei aktivierter E-Mail-Bestätigung muss der Nutzer erst den Bestätigungslink anklicken.
+- Passwörter werden von Supabase Auth verwaltet; die Website speichert sie nicht selbst.
+
+SICHERHEIT:
+- Nur Project URL + Publishable Key in public/config.js verwenden.
+- NIEMALS service_role oder Secret Key veröffentlichen.
+- Discord-Einladungslink ist bereits eingetragen.
+- Regelwerke und Spiele bleiben wie gehabt enthalten.
